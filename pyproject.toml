@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "moark-cli"
+version = "0.1.0"
+description = "模力方舟（MoArk）非官方命令行工具：对话、图像、视频、语音、向量、异步任务与算力容器管理"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "Apache-2.0" }
+authors = [{ name = "async" }]
+keywords = ["moark", "gitee-ai", "llm", "cli", "gpu", "compute"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Environment :: Console",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3 :: Only",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Python :: 3.13",
+  "Topic :: Utilities",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/yorha2B0826/moark-cli"
+Repository = "https://github.com/yorha2B0826/moark-cli"
+Issues = "https://github.com/yorha2B0826/moark-cli/issues"
+
+[project.scripts]
+moark = "moark_cli.cli:main"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/moark_cli"]
